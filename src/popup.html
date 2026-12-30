@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>german-sentence-miner</title>
+<style>
+  body { width: 280px; margin: 0; padding: 16px; box-sizing: border-box; font: 14px/1.4 system-ui, sans-serif; background: #f4f7f6; color: #0c1c1e; }
+  h1 { margin: 0 0 8px; font-size: 18px; }
+  #status { margin: 0 0 14px; padding: 8px 10px; border-radius: 8px; background: #dfe8e6; }
+  #status.ok { background: #cdeee9; } #status.bad { background: #f8d9d5; }
+  label { display: block; margin-top: 10px; }
+  input[type=text] { width: 100%; box-sizing: border-box; margin-top: 4px; padding: 7px; border: 1px solid #8da19f; border-radius: 6px; font: inherit; }
+</style>
+<h1>german-sentence-miner</h1>
+<p id="status" role="status">Checking Anki…</p>
+<label>Anki deck <input type="text" id="deck" list="decks"></label>
+<datalist id="decks"></datalist>
+<label><input type="checkbox" id="audio"> Record sentence audio</label>
+<label><input type="checkbox" id="image"> Add a screenshot</label>
+<label><input type="checkbox" id="pauseOnHover"> Pause while pointing at subtitles</label>
+<script src="popup.js"></script>
+</html>

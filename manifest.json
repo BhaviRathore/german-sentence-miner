@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "german-sentence-miner",
+  "version": "1.0.0",
+  "description": "Click a word in German YouTube subtitles to save it to Anki with the sentence, audio and a screenshot.",
+  "minimum_chrome_version": "120",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "http://127.0.0.1:8765/*",
+    "https://en.wiktionary.org/*",
+    "https://de.wiktionary.org/*",
+    "https://api.mymemory.translated.net/*"
+  ],
+  "background": { "service_worker": "src/background.js" },
+  "action": { "default_popup": "src/popup.html", "default_icon": "icons/128.png" },
+  "icons": { "48": "icons/48.png", "128": "icons/128.png" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["src/page.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["src/core.js", "src/content.js"],
+      "css": ["src/overlay.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

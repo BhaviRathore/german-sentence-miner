@@ -1,0 +1,31 @@
+.german-sentence-miner-on .ytp-caption-window-container { display: none !important; }
+.german-sentence-miner { position: absolute; inset: 0; z-index: 60; pointer-events: none; font-family: system-ui, sans-serif; display: none; }
+.german-sentence-miner-on .german-sentence-miner { display: block; }
+.german-sentence-miner-line {
+  position: absolute; bottom: 76px; left: 50%; transform: translateX(-50%);
+  width: max-content; max-width: 86%; box-sizing: border-box; padding: 8px 16px; border-radius: 10px;
+  background: rgba(12, 28, 30, .86); color: #f4f7f6; pointer-events: auto;
+  font-size: clamp(18px, 2.6vw, 34px); line-height: 1.45; text-align: center;
+}
+.german-sentence-miner-line:empty { display: none; }
+.german-sentence-miner-word { all: unset; cursor: pointer; border-radius: 4px; }
+.german-sentence-miner-word:hover, .german-sentence-miner-word:focus-visible { background: #5fd0c5; color: #0c1c1e; }
+.german-sentence-miner-word.mining { background: #f2b84b; color: #0c1c1e; }
+.german-sentence-miner-card {
+  position: absolute; transform: translateX(-50%); display: none; width: max-content; max-width: min(360px, 90%);
+  box-sizing: border-box; padding: 12px 14px; border-radius: 10px; background: #f4f7f6; color: #0c1c1e;
+  font-size: 14px; line-height: 1.4; text-align: left; box-shadow: 0 6px 24px rgba(0, 0, 0, .4);
+}
+.german-sentence-miner-card.open { display: block; }
+.german-sentence-miner-head { font-size: 20px; font-weight: 700; }
+.german-sentence-miner-sense { margin-top: 6px; }
+.german-sentence-miner-pos { margin-right: 6px; color: #0b7a75; font-style: italic; }
+.german-sentence-miner-hint { margin-top: 8px; color: #52666a; font-size: 12px; }
+.german-sentence-miner-toast {
+  position: absolute; top: 24px; left: 50%; transform: translateX(-50%); display: none; max-width: 80%;
+  padding: 10px 16px; border-radius: 10px; background: #0b5f5b; color: #fff; font-size: 15px; pointer-events: auto;
+}
+.german-sentence-miner-toast.open { display: block; }
+.german-sentence-miner-toast.error { background: #a3312a; }
+.german-sentence-miner-undo { all: unset; cursor: pointer; margin-left: 14px; font-weight: 700; text-decoration: underline; }
+.german-sentence-miner-undo:focus-visible { outline: 2px solid #fff; }
